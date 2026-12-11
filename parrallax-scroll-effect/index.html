@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Leo Arsenio — aspiring web developer and IT enthusiast."
+    />
+    <title>Leo Arsenio | Web Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-busy="true">
+      <div class="preloader-content">
+        <div class="loader-stage" aria-hidden="true">
+          <svg
+            class="loader-layer"
+            viewBox="2 -20 200 200"
+            fill="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient
+                id="cometGradOuter"
+                x1="182"
+                y1="80"
+                x2="40"
+                y2="145"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="rgba(241, 90, 36, 0)" />
+                <stop offset="45%" stop-color="rgba(241, 90, 36, 0.75)" />
+                <stop offset="85%" stop-color="#FF7A1A" />
+                <stop offset="100%" stop-color="#FFD166" />
+              </linearGradient>
+              <linearGradient
+                id="cometGradInner"
+                x1="170"
+                y1="80"
+                x2="48"
+                y2="136"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="rgba(241, 90, 36, 0)" />
+                <stop offset="50%" stop-color="rgba(255, 110, 26, 0.7)" />
+                <stop offset="100%" stop-color="#FFB84D" />
+              </linearGradient>
+              <filter id="trailGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="3.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <g class="trail-orbit-outer" style="transform-origin: 102px 80px">
+              <circle
+                class="trail-arc-outer"
+                cx="102"
+                cy="80"
+                r="80"
+                stroke="url(#cometGradOuter)"
+                stroke-width="3.2"
+                stroke-linecap="round"
+                filter="url(#trailGlow)"
+              />
+            </g>
+            <g class="trail-orbit-inner" style="transform-origin: 102px 80px">
+              <circle
+                class="trail-arc-inner"
+                cx="102"
+                cy="80"
+                r="68"
+                stroke="url(#cometGradInner)"
+                stroke-width="2"
+                stroke-linecap="round"
+                filter="url(#trailGlow)"
+              />
+            </g>
+          </svg>
+
+          <svg
+            class="loader-layer logo-ghost ghost-3"
+            viewBox="2 -20 200 200"
+            fill="none"
+            aria-hidden="true"
+          >
+            <g fill="#F15A24">
+              <polygon points="134,53 161,80 134,107 107,80" />
+              <polygon points="102,21 129,48 102,75 75,48" />
+              <polygon points="102,85 129,112 102,139 75,112" />
+              <polygon points="70,53 97,80 70,107 43,80" />
+            </g>
+          </svg>
+          <svg
+            class="loader-layer logo-ghost ghost-2"
+            viewBox="2 -20 200 200"
+            fill="none"
+            aria-hidden="true"
+          >
+            <g fill="#FF6B1A">
+              <polygon points="134,53 161,80 134,107 107,80" />
+              <polygon points="102,21 129,48 102,75 75,48" />
+              <polygon points="102,85 129,112 102,139 75,112" />
+              <polygon points="70,53 97,80 70,107 43,80" />
+            </g>
+          </svg>
+          <svg
+            class="loader-layer logo-ghost ghost-1"
+            viewBox="2 -20 200 200"
+            fill="none"
+            aria-hidden="true"
+          >
+            <g fill="#FFA233">
+              <polygon points="134,53 161,80 134,107 107,80" />
+              <polygon points="102,21 129,48 102,75 75,48" />
+              <polygon points="102,85 129,112 102,139 75,112" />
+              <polygon points="70,53 97,80 70,107 43,80" />
+            </g>
+          </svg>
+
+          <svg
+            class="loader-layer logo-main"
+            viewBox="2 -20 200 200"
+            fill="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="gradTopRight" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F7941D" />
+                <stop offset="55%" stop-color="#F15A24" />
+                <stop offset="100%" stop-color="#FF471A" />
+              </linearGradient>
+              <linearGradient id="gradBottomLeft" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FBB03B" />
+                <stop offset="65%" stop-color="#F68B28" />
+                <stop offset="100%" stop-color="#F15A24" />
+              </linearGradient>
+              <linearGradient id="bevelUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#B84B0D" />
+                <stop offset="100%" stop-color="#8C2E04" />
+              </linearGradient>
+              <linearGradient id="bevelLower" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7D2603" />
+                <stop offset="100%" stop-color="#581801" />
+              </linearGradient>
+              <linearGradient id="shineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+                <stop offset="45%" stop-color="rgba(255,255,255,0.45)" />
+                <stop offset="55%" stop-color="rgba(255,255,255,0.45)" />
+                <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+              </linearGradient>
+              <clipPath id="frontFacesClip">
+                <polygon points="134,53 161,80 134,107 107,80" />
+                <polygon points="102,21 129,48 102,75 75,48" />
+                <polygon points="102,85 129,112 102,139 75,112" />
+                <polygon points="70,53 97,80 70,107 43,80" />
+              </clipPath>
+            </defs>
+            <g class="diamond-piece piece-right">
+              <polygon points="134,53 121,53 94,80 107,80" fill="url(#bevelUpper)" />
+              <polygon points="107,80 94,80 121,107 134,107" fill="url(#bevelLower)" />
+              <polygon points="134,53 161,80 134,107 107,80" fill="url(#gradTopRight)" />
+            </g>
+            <g class="diamond-piece piece-top">
+              <polygon points="102,21 89,21 62,48 75,48" fill="url(#bevelUpper)" />
+              <polygon points="75,48 62,48 89,75 102,75" fill="url(#bevelLower)" />
+              <polygon points="102,21 129,48 102,75 75,48" fill="url(#gradTopRight)" />
+            </g>
+            <g class="diamond-piece piece-bottom">
+              <polygon points="102,85 89,85 62,112 75,112" fill="url(#bevelUpper)" />
+              <polygon points="75,112 62,112 89,139 102,139" fill="url(#bevelLower)" />
+              <polygon points="102,85 129,112 102,139 75,112" fill="url(#gradBottomLeft)" />
+            </g>
+            <g class="diamond-piece piece-left">
+              <polygon points="70,53 57,53 30,80 43,80" fill="url(#bevelUpper)" />
+              <polygon points="43,80 30,80 57,107 70,107" fill="url(#bevelLower)" />
+              <polygon points="70,53 97,80 70,107 43,80" fill="url(#gradBottomLeft)" />
+            </g>
+            <g clip-path="url(#frontFacesClip)">
+              <rect
+                class="shine-sweep"
+                x="-40"
+                y="-20"
+                width="65"
+                height="220"
+                transform="skewX(-22)"
+                fill="url(#shineGrad)"
+              />
+            </g>
+          </svg>
+        </div>
+        <p
+          class="preloader-title"
+          id="preloader-title"
+          role="status"
+          aria-live="polite"
+        >
+          Loading experience
+        </p>
+        <div
+          class="preloader-progress"
+          id="preloader-progress"
+          role="progressbar"
+          aria-label="Loading experience"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="1"
+        >
+          <span class="preloader-progress-fill"></span>
+        </div>
+        <p class="preloader-percent" id="preloader-percent">1%</p>
+      </div>
+    </div>
+    <canvas class="parallax-background" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Leo Arsenio home">
+        <span class="brand-name">
+          <span class="brand-initial" aria-hidden="true">L</span>EO
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <div class="hero-copy reveal">
+            <h1 id="hero-title">
+              <span class="hero-greeting">Hello, I'm</span>
+              <span class="accent-text hero-name">Leo Arsenio</span>
+            </h1>
+            <p class="hero-subtitle">Aspiring Web Developer &amp; IT Enthusiast</p>
+            <p class="hero-description">
+              Passionate about creating digital solutions, exploring emerging
+              technologies, and turning ideas into meaningful experiences.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section about-section"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="section-inner reveal">
+          <div class="about-layout">
+            <div class="about-overview">
+              <p class="section-kicker">01 / About</p>
+              <h2 class="section-title" id="about-title">About Me</h2>
+              <p class="section-copy about-intro">
+                Hello! I'm Leo Arsenio, an aspiring IT professional passionate
+                about technology, web development, artificial intelligence, and
+                cybersecurity. I enjoy exploring new technologies, developing
+                digital solutions, and continuously improving my technical
+                skills through real-world projects and learning experiences.
+              </p>
+            </div>
+            <div class="about-supporting">
+              <div class="about-details">
+                <p>
+                  I am an aspiring IT professional interested in web development,
+                  system development, artificial intelligence, and cybersecurity.
+                </p>
+                <p>
+                  I enjoy learning new technologies, improving digital
+                  experiences, solving technical challenges, and developing
+                  practical solutions through academic and personal projects.
+                </p>
+                <p>
+                  My experiences have allowed me to explore website improvement,
+                  AI assistant integration, malware analysis, and multimedia
+                  content production.
+                </p>
+              </div>
+              <div class="about-interests">
+                <p class="section-kicker">Technical Interests</p>
+                <div class="skills-list" aria-label="Technical interests">
+                  <span class="skill-item">Web Development</span>
+                  <span class="skill-item">System Development</span>
+                  <span class="skill-item">Artificial Intelligence</span>
+                  <span class="skill-item">Cybersecurity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section skills-section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="section-inner reveal">
+          <p class="section-kicker">02 — Skills</p>
+          <h2 class="section-title skills-title" id="skills-title">My Skills</h2>
+          <p class="section-copy skills-description">
+            Areas I have been learning and practicing through academic and
+            personal projects.
+          </p>
+          <div class="skill-grid">
+            <article class="skill-card" aria-labelledby="skill-web-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="m8 8-4 4 4 4" />
+                  <path d="m16 8 4 4-4 4" />
+                  <path d="m14 4-4 16" />
+                </svg>
+              </span>
+              <h3 id="skill-web-title">Web Development</h3>
+              <ul>
+                <li>Website Design</li>
+                <li>Frontend Development</li>
+                <li>Responsive Web Design</li>
+                <li>Website Improvement</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" aria-labelledby="skill-system-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <rect x="5" y="5" width="14" height="14" rx="2" />
+                  <path d="M9 9h6v6H9z" />
+                  <path d="M9 1v4m6-4v4m-6 14v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4" />
+                </svg>
+              </span>
+              <h3 id="skill-system-title">System Development</h3>
+              <ul>
+                <li>Programming Fundamentals</li>
+                <li>System Development</li>
+                <li>Database Concepts</li>
+                <li>Technical Documentation</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" aria-labelledby="skill-ai-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 18V5" />
+                  <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" />
+                  <path d="M17.6 6.5a3 3 0 0 1 .4 5.9" />
+                  <path d="M6 12.4a3 3 0 0 1 .4-5.9" />
+                  <path d="M7.3 14.5A3.5 3.5 0 0 0 8 21h2" />
+                  <path d="M16.7 14.5A3.5 3.5 0 0 1 16 21h-2" />
+                  <path d="M8.5 4a3.5 3.5 0 0 1 7 0" />
+                </svg>
+              </span>
+              <h3 id="skill-ai-title">Artificial Intelligence</h3>
+              <ul>
+                <li>AI Assistant Integration</li>
+                <li>AI-powered Website Features</li>
+                <li>AI Tools</li>
+                <li>Prompt Engineering</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" aria-labelledby="skill-security-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <h3 id="skill-security-title">Cybersecurity</h3>
+              <ul>
+                <li>Malware Analysis Fundamentals</li>
+                <li>XWorm Malware Analysis</li>
+                <li>Defensive Security</li>
+                <li>Security Research</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" aria-labelledby="skill-creative-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <rect x="3" y="8" width="18" height="13" rx="2" />
+                  <path d="M3 12h18M7 3l3 5m3-5 3 5" />
+                </svg>
+              </span>
+              <h3 id="skill-creative-title">Creative Technology</h3>
+              <ul>
+                <li>Video Editing</li>
+                <li>Digital Content Production</li>
+                <li>Visual Presentation</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-inner reveal">
+          <p class="section-kicker">03 / Projects</p>
+          <h2 class="section-title" id="projects-title">
+            Ideas brought <span class="accent-text">to life.</span>
+          </h2>
+          <div class="project-list">
+            <article class="project-card" aria-labelledby="project-hr1-title">
+              <p class="project-meta">Capstone Project · 2026 – Present</p>
+              <h3 class="project-title" id="project-hr1-title">
+                HR1 Recruitment and Onboarding System
+              </h3>
+              <p class="project-description">
+                HR1 is my capstone project: a recruitment and onboarding system
+                designed to improve and support recruitment and employee
+                onboarding processes. The project is currently in progress.
+              </p>
+              <div class="project-details">
+                <section class="project-detail" aria-labelledby="hr1-objectives">
+                  <h4 id="hr1-objectives">Objectives</h4>
+                  <ul>
+                    <li>Improve and support the recruitment process.</li>
+                    <li>
+                      Improve and support the employee onboarding process.
+                    </li>
+                  </ul>
+                </section>
+                <section class="project-detail" aria-labelledby="hr1-role">
+                  <h4 id="hr1-role">My Role</h4>
+                  <p>Capstone project developer</p>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="hr1-responsibilities"
+                >
+                  <h4 id="hr1-responsibilities">Responsibilities</h4>
+                  <ul>
+                    <li>
+                      Contributing to the planning and development of the
+                      system.
+                    </li>
+                    <li>
+                      Applying system development and database concepts to a
+                      real-world process.
+                    </li>
+                  </ul>
+                </section>
+                <section class="project-detail" aria-labelledby="hr1-tools">
+                  <h4 id="hr1-tools">Tools &amp; Technologies</h4>
+                  <p>Details to be added.</p>
+                </section>
+                <section
+                  class="project-detail project-results"
+                  aria-labelledby="hr1-outcomes"
+                >
+                  <h4 id="hr1-outcomes">Results &amp; Learning Outcomes</h4>
+                  <ul>
+                    <li>
+                      Ongoing learning in system development through a full
+                      capstone project.
+                    </li>
+                    <li>
+                      A better understanding of how recruitment and onboarding
+                      processes can be supported digitally.
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article
+              class="project-card"
+              aria-labelledby="project-technoshine-title"
+            >
+              <p class="project-meta">Web Development / AI Integration</p>
+              <h3 class="project-title" id="project-technoshine-title">
+                Technoshine AI Assistant
+              </h3>
+              <p class="project-description">
+                An AI assistant feature for the Technoshine company website,
+                designed to improve customer assistance and create a more
+                interactive website experience.
+              </p>
+              <div class="project-details">
+                <section
+                  class="project-detail"
+                  aria-labelledby="technoshine-objectives"
+                >
+                  <h4 id="technoshine-objectives">Objectives</h4>
+                  <ul>
+                    <li>Improve customer assistance on the company website.</li>
+                    <li>Create a more interactive website experience.</li>
+                  </ul>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="technoshine-role"
+                >
+                  <h4 id="technoshine-role">My Role</h4>
+                  <p>Web developer — AI assistant integration</p>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="technoshine-responsibilities"
+                >
+                  <h4 id="technoshine-responsibilities">Responsibilities</h4>
+                  <ul>
+                    <li>
+                      Integrating an AI assistant feature into the Technoshine
+                      website.
+                    </li>
+                    <li>
+                      Improving how visitors get help while browsing the site.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="technoshine-tools"
+                >
+                  <h4 id="technoshine-tools">Tools &amp; Technologies</h4>
+                  <p>Details to be added.</p>
+                </section>
+                <section
+                  class="project-detail project-results"
+                  aria-labelledby="technoshine-outcomes"
+                >
+                  <h4 id="technoshine-outcomes">
+                    Results &amp; Learning Outcomes
+                  </h4>
+                  <ul>
+                    <li>Hands-on experience with AI assistant integration.</li>
+                    <li>
+                      Experience building AI-powered website features and
+                      improving an existing website.
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article class="project-card" aria-labelledby="project-xworm-title">
+              <p class="project-meta">
+                Cybersecurity / Defensive Security · 2024 – 2025
+              </p>
+              <h3 class="project-title" id="project-xworm-title">
+                XWorm Malware Analysis
+              </h3>
+              <p class="project-description">
+                A cybersecurity learning project focused on understanding
+                XWorm malware behavior, malware analysis fundamentals, and
+                defensive security approaches.
+              </p>
+              <div class="project-details">
+                <section
+                  class="project-detail"
+                  aria-labelledby="xworm-objectives"
+                >
+                  <h4 id="xworm-objectives">Objectives</h4>
+                  <ul>
+                    <li>Understand how XWorm behaves.</li>
+                    <li>Learn the fundamentals of malware analysis.</li>
+                    <li>Explore defensive security approaches.</li>
+                  </ul>
+                </section>
+                <section class="project-detail" aria-labelledby="xworm-role">
+                  <h4 id="xworm-role">My Role</h4>
+                  <p>Cybersecurity learner and researcher</p>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="xworm-responsibilities"
+                >
+                  <h4 id="xworm-responsibilities">Responsibilities</h4>
+                  <ul>
+                    <li>Studying XWorm malware behavior.</li>
+                    <li>
+                      Researching defensive security approaches related to the
+                      findings.
+                    </li>
+                  </ul>
+                </section>
+                <section class="project-detail" aria-labelledby="xworm-tools">
+                  <h4 id="xworm-tools">Tools &amp; Technologies</h4>
+                  <p>Details to be added.</p>
+                </section>
+                <section
+                  class="project-detail project-results"
+                  aria-labelledby="xworm-outcomes"
+                >
+                  <h4 id="xworm-outcomes">Results &amp; Learning Outcomes</h4>
+                  <ul>
+                    <li>A foundation in malware analysis fundamentals.</li>
+                    <li>
+                      A stronger understanding of defensive security and
+                      security research.
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article
+              class="project-card"
+              aria-labelledby="project-mandarin-title"
+            >
+              <p class="project-meta">Multimedia / Video Production</p>
+              <h3 class="project-title" id="project-mandarin-title">
+                Mandarin Hotel Marble Restoration
+              </h3>
+              <p class="project-description">
+                A promotional video production project showcasing marble
+                restoration processes, techniques, and the transformation of
+                marble flooring.
+              </p>
+              <div class="project-details">
+                <section
+                  class="project-detail"
+                  aria-labelledby="mandarin-objectives"
+                >
+                  <h4 id="mandarin-objectives">Objectives</h4>
+                  <ul>
+                    <li>Showcase the marble restoration process and techniques.</li>
+                    <li>
+                      Present the transformation of the marble flooring in a
+                      promotional video.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="mandarin-role"
+                >
+                  <h4 id="mandarin-role">My Role</h4>
+                  <p>Video editor and content producer</p>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="mandarin-responsibilities"
+                >
+                  <h4 id="mandarin-responsibilities">Responsibilities</h4>
+                  <ul>
+                    <li>Producing and editing the promotional video.</li>
+                    <li>
+                      Presenting the restoration process and results visually.
+                    </li>
+                  </ul>
+                </section>
+                <section
+                  class="project-detail"
+                  aria-labelledby="mandarin-tools"
+                >
+                  <h4 id="mandarin-tools">Tools &amp; Technologies</h4>
+                  <p>Details to be added.</p>
+                </section>
+                <section
+                  class="project-detail project-results"
+                  aria-labelledby="mandarin-outcomes"
+                >
+                  <h4 id="mandarin-outcomes">
+                    Results &amp; Learning Outcomes
+                  </h4>
+                  <ul>
+                    <li>
+                      Experience in video editing and digital content
+                      production.
+                    </li>
+                    <li>
+                      Practice in visual presentation for a promotional
+                      project.
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article class="project-card" aria-labelledby="project-portrait-title">
+              <p class="project-meta">Interactive Web Experience</p>
+              <h3 class="project-title" id="project-portrait-title">
+                Scroll-driven Portrait
+              </h3>
+              <p class="project-description">
+                A frame-by-frame portrait animation made from the supplied
+                image sequence. Scrolling through the page smoothly advances
+                the frames in the background.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="section-inner reveal">
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <p class="section-kicker">04 — Contact</p>
+              <h2 class="section-title contact-title" id="contact-title">
+                Let’s Work Together
+              </h2>
+              <p class="contact-description">
+                I'm always interested in connecting with people, learning about
+                new opportunities, and exploring exciting technology projects.
+                Feel free to get in touch!
+              </p>
+              <div class="contact-methods">
+                <a class="contact-method" href="mailto:leoarsenio12@gmail.com">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">leoarsenio12@gmail.com</span>
+                  </span>
+                </a>
+                <a
+                  class="contact-method"
+                  href="https://github.com/LeoExequiel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/LeoExequiel</span>
+                  </span>
+                </a>
+                <div class="contact-method">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <span class="contact-method-copy">
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Philippines</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Leo Arsenio · Aspiring Web Developer &amp; IT Enthusiast</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
